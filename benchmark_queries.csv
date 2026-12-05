@@ -1,0 +1,51 @@
+﻿id,tipo,pergunta,documento_esperado,pagina_esperada
+1,Direta,"Segundo a BNCC, qual deve ser o foco da ação pedagógica nos dois primeiros anos do Ensino Fundamental?",BNCC,5
+2,Reformulada,Uma professora acredita que fazer o aluno com dislexia repetir o ano escolar resolve o problema. O que a literatura indica sobre isso?,Cartilha-LANCE,14
+3,Direta,"A partir de que idade é dever dos pais ou responsáveis matricular os filhos no ensino fundamental, segundo a LDB?",diretrizes,3
+5,Direta,Qual é a frequência mínima exigida pela LDB para a aprovação do aluno?,diretrizes,9
+6,Reformulada,Por que alguns estudantes com dislexia descrevem a sensação de que as letras ficam se movendo enquanto leem?,ColeçãoDomExplica,14
+7,Direta,Por meio de qual decreto e em que data foi instituída a Política Nacional de Alfabetização (PNA)?,Politica_Nacional,3
+8,Reformulada,"Que caminhos o cérebro usa para reconhecer palavras escritas, e qual deles é acionado diante de palavras desconhecidas?",ColeçãoDomExplica,17
+9,Direta,Quais são os três componentes principais das funções executivas?,NEUROCI,5
+11,Direta,Quais são os três sistemas neurais da leitura ativados no cérebro?,Cartilha-LANCE; ColeçãoDomExplica,5; 19
+12,Reformulada,Fazer o aluno disléxico resolver muitas listas de exercícios repetitivos ajuda a diminuir a dificuldade dele?,5ef284a8,9
+13,Direta,Quantas sessões teve o programa de intervenção fonológica aplicado a escolares de risco para a dislexia e qual a duração de cada uma?,download.pdf,4
+14,Reformulada,Que cuidado o professor deve ter ao pedir que um estudante disléxico leia na frente da turma?,Cartilha-LANCE; 5ef284a8,12; 14
+15,Direta,Que tamanho mínimo de fonte e que espaçamento entre linhas são recomendados para facilitar a leitura de pessoas com dislexia?,ColeçãoDomExplica,15
+17,Reformulada,Que adaptações a escola pode fazer na aplicação de provas para estudantes com dislexia?,5ef284a8; 5ef284a8; ColeçãoDomExplica,15; 16; 28
+18,Reformulada,Qual a diferença entre a abordagem psicopedagógica que treina funções cognitivas e a que considera as relações e a subjetividade do sujeito?,para_quem_serve,4
+19,Reformulada,Qual foi a amostra do estudo de remediação fonológica com crianças com dislexia do development e como ela foi dividida?,download(1).pdf,2
+21,Direta,O que a Nota Técnica nº 04/2014 do Ministério da Educação deliberou sobre a exigência de laudo médico em escolas regulares?,para_quem_serve,12
+22,Reformulada,"Para a Psicopedagogia Dinâmica, qual é o papel do psicopedagogo diante de um aluno com dificuldades de aprendizagem e quais são as duas principais instâncias que influenciam esse sujeito?",para_quem_serve,2
+23,Direta,Quais são as quatro estruturas do sujeito da aprendizagem descritas por Sara Paín que não podem ser compreendidas de forma fragmentada?,para_quem_serve,5
+24,Reformulada,"De acordo com Maria Lucia Lemme Weiss, de que maneira a escola pode contribuir para o fracasso escolar ou provocar excesso de ansiedade no estudante?",para_quem_serve,10
+25,Direta,Quantos escolares participaram do estudo sobre a eficácia de um programa de intervenção fonológica em escolares de risco para a dislexia e como foram divididos nos grupos GI e GII?,download.pdf,2
+26,Reformulada,Como o índice de Porcentagem de Consoantes Corretas (PCC) é calculado e quais são as faixas que classificam a gravidade do transtorno fonológico?,download.pdf,3
+27,Direta,"No estudo de intervenção fonológica com escolares de risco para a dislexia, quantos por cento dos alunos do GII mantiveram o transtorno fonológico na pós-testagem e o que isso indica?",download.pdf,9
+28,Direta,Quantas sessões foram realizadas no programa de remediação fonológica em escolares com dislexia do desenvolvimento e qual era a duração e frequência semanal de cada sessão?,download(1).pdf,3
+29,Reformulada,Quais foram as alterações encontradas nas avaliações neurológica e neuropsicológica dos participantes do Grupo I no estudo de remediação fonológica?,download(1).pdf,2
+30,Direta,Qual é a carga horária mínima anual e o número mínimo de dias de efetivo trabalho escolar exigidos pela LDB para os níveis fundamental e médio?,diretrizes,8
+31,Reformulada,Em quais situações a prática da Educação Física torna-se facultativa ao aluno da educação básica segundo a LDB?,diretrizes,10
+32,Direta,"Qual é a finalidade da educação infantil e como deve ser feita a avaliação nessa etapa, conforme a LDB?",diretrizes,11
+33,Reformulada,Como a LDB organiza a oferta da educação especial e a partir de qual faixa etária ela deve ter início?,diretrizes,19
+34,Direta,"Quais percentuais mínimos da receita resultante de impostos a União, os Estados, o Distrito Federal e os Municípios devem aplicar anualmente na manutenção e desenvolvimento do ensino público?",diretrizes,22
+35,Direta,Qual dia o calendário escolar deve incluir como Dia Nacional da Consciência Negra segundo a LDB?,diretrizes,25
+36,Direta,Quais cursos foram oferecidos na plataforma Avamec dentro do programa Tempo de Aprender e qual programa foi criado para as famílias na PNA?,Politica_Nacional,4
+37,Reformulada,"Como o Caderno da Política Nacional de Alfabetização define os conceitos de alfabetização, literacia e princípio alfabético?",Politica_Nacional,12
+38,Direta,Quais foram as colocações do Brasil em leitura e matemática no ranking do PISA citadas no Caderno da PNA?,Politica_Nacional,9
+39,Direta,"Segundo a Coleção Dom Explica, qual é o aumento de risco de uma pessoa ter dislexia quando seus pais possuem essa condição e qual é a prevalência estimada na população pelo DSM-5-TR?",ColeçãoDomExplica; ColeçãoDomExplica,8; 20
+40,Reformulada,Que recursos tecnológicos e estratégias compensatórias adolescentes e adultos com dislexia costumam usar para lidar com textos escritos?,ColeçãoDomExplica,12
+41,Direta,Quais percentuais de empreendedores americanos e de pessoas em populações carcerárias apresentam dislexia segundo as pesquisas citadas na Coleção Dom Explica?,ColeçãoDomExplica,26
+42,Reformulada,Por que o diagnóstico de dislexia só pode ser concluído após os três primeiros anos do Ensino Fundamental I e por que o laudo não tem prazo de validade?,ColeçãoDomExplica,28
+43,Direta,"De acordo com a cartilha Juntando as Peças, o que significam os termos gregos dys e lexia e como a Associação Internacional de Dislexia define esse transtorno?",Cartilha-LANCE,3
+44,Reformulada,"Qual a diferença entre dislexia e dificuldade de leitura, e que fatores podem causar dificuldades de leitura que não são dislexia?",Cartilha-LANCE,4
+45,Direta,Quais profissionais compõem a equipe multiprofissional responsável pelo diagnóstico da dislexia segundo a cartilha do LANCE?,Cartilha-LANCE,9
+46,Reformulada,De que modo a dislexia impacta o comportamento das crianças na escola e a autoestima de adolescentes e adultos?,Cartilha-LANCE,8
+47,Direta,Como a dislexia é classificada segundo Ianhez (2002) e Rotta (2006) na cartilha Minutos do Saber?,5ef284a8,11
+48,Reformulada,Onde o estudante disléxico deve se sentar na sala de aula e como o professor deve se comunicar com ele para facilitar a aprendizagem?,5ef284a8,13
+49,Direta,O que o professor deve fazer antes de registrar a nota da prova de um aluno com dislexia segundo a cartilha da UNIFESO?,5ef284a8,17
+50,Direta,Qual é o papel do córtex pré-frontal e do sistema límbico no processo de aprendizagem segundo o artigo sobre neurociências e funções executivas?,NEUROCI,4
+51,Reformulada,"Como estados emocionais positivos e negativos interferem na liberação de dopamina, na ativação da amígdala e na aprendizagem dos adolescentes?",NEUROCI,5
+52,Direta,Quais estratégias pedagógicas são recomendadas para fortalecer as funções executivas dos estudantes na escola?,NEUROCI; NEUROCI,6; 7
+53,Direta,Quais são os cinco campos de atuação considerados na organização das práticas de linguagem de Língua Portuguesa na BNCC?,BNCC,30
+54,Reformulada,Como a BNCC diferencia o ponto de partida do método fônico e do método global na alfabetização e o que são regularidades diretas entre fonema e grafema?,ColeçãoDomExplica; BNCC,18; 38
